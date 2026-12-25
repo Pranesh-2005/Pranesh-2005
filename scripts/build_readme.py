@@ -106,8 +106,8 @@ def ground(body):
 
 
 def upright(x, y, body, z=0):
-    """A screen-aligned frame standing on ground point (x, y)."""
-    return ground(f'<g transform="translate({n(x)} {n(y)})"><g class="u"><g transform="scale(1 {1 / P:.5f})">'
+    """A screen-aligned frame standing on ground point (x, y). Goes inside one shared ground()."""
+    return (f'<g transform="translate({n(x)} {n(y)})"><g class="u"><g transform="scale(1 {1 / P:.5f})">'
                   f'<g transform="translate(0 {n(-z * Q)})">{body}</g></g></g></g>')
 
 
@@ -130,8 +130,7 @@ def box(x, y, w, d, z, h, t, rng, col=None, chance=.2):
         inner = f'<path fill="{fill}" stroke="{fill}" stroke-width=".7" d="M0 0h{n(width)}v{n(-h)}h{n(-width)}z"/>'
         if chance:
             dim, lit = windows(width, h, rng, chance)
-            glow = f' class="tw" style="animation-delay:-{rng.random() * 6:.1f}s"'
-            inner += f'<path fill="{t["win"]}" d="{dim}"/><path fill="{t["lit"]}"{glow} d="{lit}"/>'
+            inner += f'<path fill="{t["win"]}" d="{dim}"/><path fill="{t["lit"]}" d="{lit}"/>'
         walls += f'<g class="{cls}"><g transform="scale(1 {Q:.5f}) translate({n(x0)} 0)">{inner}</g></g>'
     top = (f'<g transform="translate(0 {n(-h * Q)})">'
            + ground(f'<path fill="{roof}" stroke="{roof}" stroke-width=".7" d="M0 0h{n(-w)}v{n(-d)}h{n(w)}z"/>') + "</g>")
@@ -198,10 +197,10 @@ def hero(theme, phone, count):
     towers.sort(key=lambda b: (b[0], b[1]))
 
     # letters are extruded by stacking slices along the ground, back to front
-    depth, letters = 11, ""
+    depth, letters = 10, ""
     for j in range(depth + 1):
         fill = t["face"] if j == depth else t["side2"] if j < 2 else t["side"]
-        letters += upright(0, name_y + (j - depth) * 2.8,
+        letters += upright(0, name_y + (j - depth) * 3.1,
                            f'<g class="a"><text transform="scale(1 {Q:.5f})" class="n" font-size="{size}" '
                            f'text-anchor="middle" textLength="{name_w}" fill="{fill}">PRANESH</text></g>')
 
@@ -217,15 +216,14 @@ def hero(theme, phone, count):
 
     names = ", ".join(r[1] for r in REPOS)
     return page(W, H, f"Pranesh: AI engineer building LLM agents. {total} pull requests merged into {names}.",
-                f'<g transform="translate({cx} {cy}) scale({.85 if phone else 1})">{slab}'
-                + ground(f'<path d="{grid}" stroke="{t["grid"]}" fill="none"/><g fill="none" stroke-linejoin="round">{roads}</g>')
-                + "".join(b[2] for b in towers) + letters + labels + f"</g>{copy}", motion_css())
+                f'<g transform="translate({cx} {cy}) scale({.85 if phone else 1})">{ground(slab)}'
+                + ground(f'<path d="{grid}" stroke="{t["grid"]}" fill="none"/><g fill="none" stroke-linejoin="round">{roads}</g>'
+                         + "".join(b[2] for b in towers) + letters + labels) + f"</g>{copy}", motion_css())
 
 
 def page(w, h, title, body, css=""):
     css = (font("U", "name.woff2") + font("A", "text.woff2") + "text{font-family:A,Arial,sans-serif}.n{font-family:U,Arial Black,sans-serif}"
            + css + ".beam{stroke-dasharray:16 104;animation:beam 5.6s linear infinite}@keyframes beam{from{stroke-dashoffset:16}to{stroke-dashoffset:-104}}"
-           ".tw{animation:tw 6s ease-in-out infinite}@keyframes tw{50%{opacity:.45}}"
            "@media (prefers-reduced-motion:reduce){*{animation:none!important}}")
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img">'
             f"<title>{escape(title)}</title><style>{css}</style>{body}</svg>")
@@ -248,9 +246,9 @@ def numbers(theme, phone, data):
         face = (f'<g class="a"><text transform="scale(1 {Q:.5f}) translate({-w / 2} -36)" class="n" font-size="{66 if len(num) < 5 else 56}" '
                 f'text-anchor="middle" fill="{t[accent] if theme == "dark" else t["face"]}">{num}</text></g>')
         body += (f'<g transform="translate({n(x)} {y}) scale({scale})">'
-                 + box(0, 0, w + 24, d + 24, -14, 14, t, random, (t[accent],) * 3, 0)
+                 + ground(box(0, 0, w + 24, d + 24, -14, 14, t, random, (t[accent],) * 3, 0)
                  + box(0, 0, w, d, 0, h, t, random, plain(theme), 0)
-                 + upright(w / 2, d / 2, face) + "</g>"
+                 + upright(w / 2, d / 2, face)) + "</g>"
                  + "".join(f'<text x="{n(x)}" y="{H - 40 + k * 29}" font-size="{fs}" text-anchor="middle" fill="{t["ink"]}">{part}</text>'
                            for k, part in enumerate(label)))
     return page(W, H, "; ".join(f"{a} {' '.join(b)}" for a, b, _ in items), body, still_css())
@@ -279,7 +277,7 @@ def tint(color, theme):
 def globe(theme):
     """Icons orbit on five rings. Each icon has a far copy and a near copy, so near ones always cover far ones."""
     t, icons = THEMES[theme], json.loads((ROOT / "scripts/icons.json").read_text())
-    R, tilt, period, far, near, css, rings = 235, math.radians(18), 40, "", "", "", ""
+    R, tilt, period, far, near, css, rings = 235, math.radians(18), 20, "", "", "", ""
     ct, st, steps = math.cos(tilt), math.sin(tilt), 36
     for k, names in enumerate(GLOBE):
         lat = math.radians(56 - 28 * k)
@@ -341,7 +339,7 @@ def project(key, title, lines, theme, data):
             a = math.tau * i / 5 + .3
             x, y = 92 * math.cos(a), 92 * math.sin(a)
             line = f'd="M0 0L{n(x)} {n(y)}" stroke-width="5"'
-            boxes.append((-999, i, ground(f'<path {line} stroke="{t["lit"]}"/>')))
+            boxes.append((-999, i, f'<path {line} stroke="{t["lit"]}"/>'))
             boxes.append((x, y, box(x, y, 34, 34, 0, 42, t, rng, plain(theme), 0)))
         boxes.append((0, 0, box(0, 0, 46, 46, 0, 92, t, rng, mint, 0)))
     else:  # the last 30 days of real contributions
@@ -356,7 +354,7 @@ def project(key, title, lines, theme, data):
     text = "".join(f'<text x="34" y="{128 + i * 33}" font-size="23" fill="{t["sub"]}">{escape(l)}</text>' for i, l in enumerate(lines))
     body = (f'<rect x="2" y="2" width="586" height="286" rx="14" fill="{t["pill"]}" stroke="{t["line"]}"/>'
             f'<text x="34" y="74" font-size="36" fill="{t["ink"]}">{title}</text>{text}'
-            f'<g transform="translate(448 {212 if key == "ragobserve" else 185})">{"".join(b[2] for b in boxes)}{extra}</g>')
+            f'<g transform="translate(448 {212 if key == "ragobserve" else 185})">{ground("".join(b[2] for b in boxes) + extra)}</g>')
     css = still_css() + ".chase{opacity:0;animation:chase 3s linear infinite}@keyframes chase{0%{opacity:1}45%{opacity:0}}"
     return page(590, 290, f"{title}: {' '.join(lines)}", body, css)
 
