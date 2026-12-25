@@ -2,7 +2,7 @@ name: Update README cards
 
 on:
   schedule:
-    - cron: "0 * * * *"
+    - cron: "0 */6 * * *"
   workflow_dispatch:
 
 permissions:
@@ -19,40 +19,60 @@ jobs:
         uses: Pranesh-2005/github-readme-stats-fast-action@v1
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&theme=radical
+          options: username=${{ github.repository_owner }}&show_icons=true&bg_color=0a192f&title_color=64ffda&text_color=ccd6f6&icon_color=ffb454&ring_color=64ffda&border_color=35588a
           path: profile/stats.svg
+          token: ${{ secrets.PAT_1 }}
+
+      - name: Generate light stats card
+        uses: Pranesh-2005/github-readme-stats-fast-action@v1
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&bg_color=ffffff&title_color=0b7564&text_color=0a192f&icon_color=b96a0d&ring_color=0b7564&border_color=a9bdd8
+          path: profile/stats-light.svg
+          token: ${{ secrets.PAT_1 }}
+
+      - name: Generate top languages card
+        uses: Pranesh-2005/github-readme-stats-fast-action@v1
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&bg_color=0a192f&title_color=64ffda&text_color=ccd6f6&icon_color=ffb454&ring_color=64ffda&border_color=35588a
+          path: profile/top-langs.svg
+          token: ${{ secrets.PAT_1 }}
+
+      - name: Generate light top languages card
+        uses: Pranesh-2005/github-readme-stats-fast-action@v1
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&bg_color=ffffff&title_color=0b7564&text_color=0a192f&icon_color=b96a0d&ring_color=0b7564&border_color=a9bdd8
+          path: profile/top-langs-light.svg
           token: ${{ secrets.PAT_1 }}
 
       - name: Generate streak card
         uses: Pranesh-2005/github-readme-stats-fast-action@v1
         with:
           card: streak
-          options: username=${{ github.repository_owner }}&show_icons=true&theme=radical
+          options: username=${{ github.repository_owner }}&bg_color=0a192f&title_color=64ffda&text_color=ccd6f6&icon_color=ffb454&ring_color=64ffda&border_color=35588a
           path: profile/streak.svg
           token: ${{ secrets.PAT_1 }}
 
-      - name: Generate Top Languages card
+      - name: Generate light streak card
         uses: Pranesh-2005/github-readme-stats-fast-action@v1
         with:
-          card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&theme=radical
-          path: profile/top-langs.svg
+          card: streak
+          options: username=${{ github.repository_owner }}&bg_color=ffffff&title_color=0b7564&text_color=0a192f&icon_color=b96a0d&ring_color=0b7564&border_color=a9bdd8
+          path: profile/streak-light.svg
           token: ${{ secrets.PAT_1 }}
 
-      - name: Generate Wakatime card
-        uses: Pranesh-2005/github-readme-stats-fast-action@v1
-        with:
-          card: wakatime
-          options: username=praneshjs
-          path: profile/wakatime.svg
-          token: ${{ secrets.PAT_1 }}
-
+      - name: Draw 3D sections
+        run: python3 scripts/build_readme.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Commit cards
         run: |
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
 
-          git add profile/*.svg
+          git add profile/*.svg assets/*.svg scripts/data.json
           git commit -m "Update README cards" || echo "No changes to commit"
           git push origin HEAD

@@ -1,202 +1,107 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=blue&height=160&section=header&text=எல்லா%20புகழும்%20இறைவனுக்கே%20✝%20🕉%20☪&fontSize=32&fontColor=ffffff"/>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=blue&height=160&section=header&text=Pranesh's%20GitHub&fontSize=30&fontColor=ffffff"/>
-</p>
+<p align="center">எல்லா புகழும் இறைவனுக்கே ✝ 🕉 ☪</p>
 
-<h2 align="center">👋 Hi there, I'm Pranesh</h2>
-
-<p align="center">
-  🎓 B.Tech AI & ML Graduate | 🧠 AI & Web Developer | 🌐 Erode, India
-</p>
-
----
-
-### 🚀 About Me
-
-I’m a **B.Tech graduate** in **Artificial Intelligence and Machine Learning** from **Bannari Amman Institute of Technology**.  
-Passionate about **Machine Learning, NLP, Deep Learning, and Cloud Computing**, I enjoy building **AI-powered applications**, **automation tools**, and **cloud-integrated systems**.  
-I’m proficient in **C, Java, Python (Basics), SQL**, and have hands-on experience with **AI Agents, LLMs, Vision Models, and Cloud Technologies**.
-
----
-
-### 🧠 My Skills
-
-<h3>
-  <p>
-  <b>Programming Language</b>
-</p>
-  <a href="#">
-    <img
-      src="https://skill-icons-fast.vercel.app/api/icons?i=c,java,python,go&titles=true"
-    />
-  </a>
-</h3>
-
-
-<h3>
-  <p>
-  <b> Full Stack</b>
-</p>
-  <a href="#">
-    <img
-      src="https://skill-icons-fast.vercel.app/api/icons?i=html,css,js,gradio,flask,fastapi,graphql,postgres,mysql,redis&titles=true"
-    />
-  </a>
-</h3>
-
-<h3>
-  <p>
-  <b>ML,DS&DL</b>
-</p>
-  <a href="#">
-    <img
-      src="https://skill-icons-fast.vercel.app/api/icons?i=numpy,pandas,matplotlib,sklearn,tensorflow,pytorch,opencv&titles=true"
-    />
-  </a>
-</h3>
-
-<h3>
-  <p>
-  <b>LLM, GenAI & AI Agents</b>
-</p>
-  <a href="#">
-    <img
-      src="https://skill-icons-fast.vercel.app/api/icons?i=ollama,langchain,crewai,n8n,mcp&titles=true"
-    />
-  </a>
-</h3>
-
-<h3>
-  <p>
-  <b>Cloud & Deployment</b>
-</p>
-  <a href="#">
-    <img
-      src="https://skill-icons-fast.vercel.app/api/icons?i=azure,linux,bash,docker,vercel,render,railway,huggingface,supabase&titles=true"
-    />
-  </a>
-</h3>
-
-
-<h3>
-  <p>
-  <b>IDE, Package Manager & Version Control</b>
-</p>
-  <a href="#">
-    <img
-      src="https://skill-icons-fast.vercel.app/api/icons?i=vscode,pycharm,intel,jupyter,googlecolab,pypi,git,github,gitlab&titles=true"
-    />
-  </a>
-</h3>
-
----
-
-### 🧑💻 Experience
-
-**AI Engineering Intern — Wipro Connected Services** *(formerly Harman DTS)* · Feb 2026 – Jun 2026
-
-- Achieved **82% executable-SQL generation (37/45)** on the **Spider benchmark** by building an **NL2SQL2NL** system on the **Model Context Protocol (MCP)** with schema-aware prompting, enabling context-aware, multi-turn plain-English querying of relational databases for business users.  
-- Reduced SQL composition time by **40%** and passed **100% of an 8-query business demo suite** by delivering the pipeline to non-technical stakeholders with conversational, **Matplotlib-based chart generation**.  
-- Deployed team-built agents and MCP servers to **AWS Bedrock AgentCore Runtime** by containerizing FastAPI services as **linux/arm64 Docker** images against the AgentCore service contract and publishing to **Amazon ECR**, covering both HTTP and MCP runtime protocols.  
-- Achieved **92% tool–agent alignment accuracy** and **35% faster agent development** by building a **Multi-Agent Workflow Optimizer** with ontology-driven requirement parsing and AgentBank validation, preventing 5+ duplicate tool implementations.  
-
----
-
-### 💼 Projects
-
-- 🔁 **turnloop – Agentic Coding Harness** *(Python, Textual, vLLM, Modal, PyPI)* — [github.com/Pranesh-2005/turnloop](https://github.com/Pranesh-2005/turnloop)  
-  Cut agent input-token usage by **20%** and tool-call error rate to **0%** by building an evaluation harness and running a **7-arm, 84-run ablation** on agentic-harness design; disabling context compaction cost 39% more input tokens (273K vs 196K median). Shipped to **PyPI** — 21,300 lines of Python, 383 tests, only 5 runtime dependencies, no vendor SDKs — and self-hosted the 744B-parameter **GLM-5.2 MoE** evaluation target on **vLLM** across 4x H200 GPUs via **Modal**.  
-- ☁️ **CloudLens – Multi-Agent AWS Operations Platform** *(LangGraph, FastAPI, A2A)* — [github.com/Pranesh-2005/Cloudlens](https://github.com/Pranesh-2005/Cloudlens)  
-  Built a **LangGraph supervisor** routing to **6 specialist agents** for cost, forecasting, security, and deployment across tenant AWS accounts, exposed through both an **A2A** protocol server and a **FastMCP** endpoint, with **Fernet-encrypted credentials** and human approval gating on every mutating action.  
-- 🔍 **RagObserve – RAG Observability Platform** *(Python, FastAPI, SQLite, PyPI)* — [github.com/Pranesh-2005/RagObserve](https://github.com/Pranesh-2005/RagObserve)  
-  Cut tracing overhead **136x** (379.8 ms → 2.8 ms per trace) by moving the SQLite writer to **WAL journaling**, making the tracer safe on an application's hot path; covers **11 LLM providers** with LangChain and LlamaIndex adapters, fully offline.  
-- 🧠 **LLM Chatbot with Long-Term RAG Memory** *(Qwen2.5-7B, LoRA, Unsloth, Modal, GGUF)*  
-  Fine-tuned **Qwen2.5-7B-Instruct** with **LoRA (Unsloth)** on serverless **Modal A10G** GPUs using **14K instruction-tuning samples** engineered from 120K+ raw chat messages; added long-term memory via RAG retrieval over **30K+ embedded bursts** and exported **4-bit GGUF** models for local inference.  
-
----
-
-### 📜 Certifications
-
-- **Anthropic:** Introduction to Model Context Protocol; Model Context Protocol: Advanced Topics  
-- **Microsoft:** Azure AI Fundamentals (AI-901)  
-- **freeCodeCamp:** Machine Learning with Python  
-
----
-
-### 🏆 Achievements & Open Source
-
-- ⭐ **github-readme-stats-fast** — GitHub profile stats generator with a companion **GitHub Action**: **270+ stars, 59 forks**.  
-- 📦 **PyPI packages** — `turnloop` (agentic coding CLI), `guardix` (prompt-injection guard), `Text-Emotion`, `DocTok`.  
-- 🤗 **35+ AI demos** built and deployed on **Hugging Face**, spanning RAG, agents, and model-internals visualizers (GPT-2, ViT, YOLO).  
-
----
-
-### 🎯 Areas of Interest
-
-- Artificial Intelligence & Machine Learning  
-- Generative AI & LLMs  
-- AI Agents & Automation  
-- Cloud Computing (Azure) & Docker  
-- Database Design & Vector Databases (ChromaDB)  
-- Intelligent Automation  
-
----
-
-### 🐍 GitHub Snake
+<h1 align="center">
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-phone-dark.svg">
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/hero-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" width="100%" alt="Pranesh, AI engineer building LLM agents. A 3D city where each tower is a project that merged my code: AutoGPT, Transformers, llama.cpp, Docling, Google ADK, Pipecat, txtai, PixelRAG and OpenInference.">
+</picture>
+</h1>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Pranesh-2005/Pranesh-2005/output/github-snake.svg"/>
+<a href="https://pranesh.site"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-portfolio-dark.svg"><img src="assets/button-portfolio-light.svg" width="150" alt="Portfolio, pranesh.site"></picture></a>
+<a href="https://www.linkedin.com/in/pranesh5264/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-linkedin-dark.svg"><img src="assets/button-linkedin-light.svg" width="150" alt="LinkedIn"></picture></a>
+<a href="https://huggingface.co/PraneshJs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-huggingface-dark.svg"><img src="assets/button-huggingface-light.svg" width="150" alt="Hugging Face"></picture></a>
+<a href="https://pypi.org/project/turnloop/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-pypi-dark.svg"><img src="assets/button-pypi-light.svg" width="150" alt="turnloop on PyPI"></picture></a>
+<a href="mailto:praneshmadhan646@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-email-dark.svg"><img src="assets/button-email-light.svg" width="150" alt="Email"></picture></a>
 </p>
-
----
-
-### 📊 GitHub Stats
-
-![Stats](./profile/stats.svg)  
-![Top Langs](./profile/top-langs.svg)  
-
----
-
-### 🔥 Contribution Streak
-
-![Streak](./profile/streak.svg)
-
----
-
-### ⏲ WakaTime Stats
-
-![WakaTime](./profile/wakatime.svg)
-
----
-
-### 👁 Profile Views
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Pranesh-2005&label=Profile%20views&color=0e75b6&style=flat" alt="Pranesh-2005" />
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/numbers-phone-dark.svg">
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/numbers-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/numbers-dark.svg">
+  <img src="assets/numbers-light.svg" width="100%" alt="5 Python packages on PyPI, 3,600+ downloads, 320+ stars on github-readme-stats-fast">
+</picture>
 </p>
 
----
+## Open source
 
-### ☕ Support Me
+Each tower in the city is one of these projects. The links go to my merged fixes.
 
-<a href="https://razorpay.me/@praneshjs" target="_blank">
-  <img src="https://img.shields.io/badge/Support%20Me-Razorpay-0C2451?style=for-the-badge&logo=razorpay&logoColor=white"/>
-</a>
+- **AutoGPT** [#18465](https://github.com/Significant-Gravitas/AutoGPT/pull/18465): GitHub label blocks accept pull request links and special characters in labels
+- **Hugging Face Transformers** [#51761](https://github.com/huggingface/transformers/pull/51761): token healing no longer skips tail tokens that start with a space
+- **llama.cpp** [#33548](https://github.com/ggml-org/llama.cpp/pull/33548): <code>gguf-set-metadata</code> can set bool fields to false
+- **Docling** [#5832](https://github.com/docling-project/docling/pull/5832): the LaTeX parser keeps layout arguments out of document text
+- **Google ADK** [#8788](https://github.com/google/adk-python/pull/8788), [merged commit](https://github.com/google/adk-python/commit/3a4b783ab): agent tools receive real date and time values, not ISO strings
+- **Pipecat** [#7089](https://github.com/pipecat-ai/pipecat/pull/7089), [#7106](https://github.com/pipecat-ai/pipecat/pull/7106): text to speech reads "5,000" as "five thousand" and keeps clock times whole
+- **txtai** [#1713](https://github.com/neuml/txtai/pull/1713), [#1714](https://github.com/neuml/txtai/pull/1714): bound <code>LIMIT</code> and <code>OFFSET</code> now size vector search candidates and cluster results
+- **PixelRAG** [#224](https://github.com/StarTrail-org/PixelRAG/pull/224): relative links resolve against the final URL after a redirect
+- **Arize OpenInference** [#4484](https://github.com/Arize-ai/openinference/pull/4484), [#4485](https://github.com/Arize-ai/openinference/pull/4485): Groq and Together traces keep the completion on raw-response calls
 
----
-
-### 🔗 Connect with Me
+## Projects
 
 <p align="center">
-  <a href="https://github.com/pranesh-2005" target="_blank"><img src="https://img.shields.io/badge/GitHub-%23181717.svg?style=for-the-badge&logo=github&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/pranesh5264/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:praneshmadhan646@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://praneshjs.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white"/></a>
+<a href="https://github.com/Pranesh-2005/turnloop"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-turnloop-dark.svg"><img src="assets/project-turnloop-light.svg" width="390" alt="turnloop: agentic coding harness built from scratch"></picture></a>
+<a href="https://github.com/Pranesh-2005/RagObserve"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-ragobserve-dark.svg"><img src="assets/project-ragobserve-light.svg" width="390" alt="RagObserve: local-first tracing and evaluation for RAG"></picture></a>
+<a href="https://github.com/Pranesh-2005/Cloudlens"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-cloudlens-dark.svg"><img src="assets/project-cloudlens-light.svg" width="390" alt="CloudLens: multi-agent AWS operations with human approval"></picture></a>
+<a href="https://github.com/Pranesh-2005/github-readme-stats-fast"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-stats-fast-dark.svg"><img src="assets/project-stats-fast-light.svg" width="390" alt="github-readme-stats-fast: GitHub stats cards and Action"></picture></a>
 </p>
 
----
+**Live demos:** [CloudLens](https://cloudlens-three.vercel.app), [stats cards](https://readme-stats-fast.vercel.app) · **PyPI:** [turnloop](https://pypi.org/project/turnloop/), [RagObserve](https://pypi.org/project/ragobserve/), [guardix](https://pypi.org/project/guardix/) ([prompt-injection guard](https://huggingface.co/PraneshJs/PromptGuard))
+
+## Experience
+
+**Enverus**, GenAI & ML Product Intern, Oct 2026 to present
+- Built a self-improving agent that reached 76.2% execution accuracy on 500 questions from the public BIRD text-to-SQL benchmark (published fixed-prompt baseline: 59.6%).
+
+**Wipro Connected Services**, AI Engineering Intern, Feb to Jun 2026
+- Built the validation engine and React frontend of a multi-agent workflow optimizer: 92% tool-agent alignment, 35% faster agent development.
+- Deployed AI agents and MCP servers to AWS Bedrock AgentCore as FastAPI containers.
+
+**B.Tech in AI and Machine Learning**, Bannari Amman Institute of Technology, 2022 to 2026
+
+## Skills
+
+- **Agents and LLMs:** MCP, A2A, LangGraph, LangChain, CrewAI, RAG, LoRA and QLoRA fine-tuning, vLLM, Ollama, evaluation
+- **Machine learning:** PyTorch, TensorFlow, Transformers, scikit-learn, ONNX, NumPy, Pandas, OpenCV
+- **Languages and backend:** Python, Java, Go, SQL, FastAPI, Flask, PostgreSQL, Redis, ChromaDB
+- **Cloud and delivery:** AWS Bedrock AgentCore, Azure AI Foundry, Modal, Docker, GitHub Actions, Vercel, Supabase
 
 <p align="center">
-  💻 Always open to collaborating on exciting **AI, ML, or Cloud-based projects**. Let’s innovate together!
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/globe-dark.svg">
+  <img src="assets/globe-light.svg" width="380" alt="Rotating 3D globe of the tools listed above">
+</picture>
 </p>
 
+## Activity
+
+<p align="center">
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/calendar-phone-dark.svg">
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/calendar-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/calendar-dark.svg">
+  <img src="assets/calendar-light.svg" width="100%" alt="3D calendar of my GitHub contributions over the last year">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/stats.svg">
+  <img src="profile/stats-light.svg" width="407" alt="GitHub stats card">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/top-langs.svg">
+  <img src="profile/top-langs-light.svg" width="309" alt="Most used languages card">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/streak.svg">
+  <img src="profile/streak-light.svg" width="495" alt="GitHub contribution streak card">
+</picture>
+</p>
+
+**Certifications:** Anthropic, Introduction to Model Context Protocol and MCP Advanced Topics. Microsoft, Azure AI Fundamentals (AI-901). freeCodeCamp, Machine Learning with Python.
+
+<p align="center">
+<a href="https://razorpay.me/@praneshjs"><img src="https://img.shields.io/badge/Support_me-Razorpay-0a192f?style=for-the-badge&logo=razorpay&logoColor=64ffda" alt="Support me on Razorpay"></a>
+<img src="https://komarev.com/ghpvc/?username=Pranesh-2005&label=Profile%20views&color=0b7564&style=for-the-badge" alt="Profile view count">
+</p>
