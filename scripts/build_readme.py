@@ -17,8 +17,8 @@ from xml.sax.saxutils import escape
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "scripts/data.json"
 USER, OWN = "Pranesh-2005", "Pranesh-2005/github-readme-stats-fast"
-PACKAGES = "turnloop ragobserve guardix doctok txtemo".split()
-DOWNLOADS = "3,600+"  # PyPI total across all packages, updated by hand
+PACKAGES = "turnloop ragobserve guardix doctok txtemo pyagentlens pg-infra redis-infra pycalgo".split()
+DOWNLOADS = "3,900+"  # PyPI total across all packages, updated by hand
 PITCH = math.radians(33)
 P, Q = math.sin(PITCH), math.cos(PITCH)
 YAW, SWAY, PERIOD, STEPS = 25, 12, 18, 36

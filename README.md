@@ -13,7 +13,7 @@
 <a href="https://pranesh.site"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-portfolio-dark.svg"><img src="assets/button-portfolio-light.svg" width="150" alt="Portfolio, pranesh.site"></picture></a>
 <a href="https://www.linkedin.com/in/pranesh5264/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-linkedin-dark.svg"><img src="assets/button-linkedin-light.svg" width="150" alt="LinkedIn"></picture></a>
 <a href="https://huggingface.co/PraneshJs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-huggingface-dark.svg"><img src="assets/button-huggingface-light.svg" width="150" alt="Hugging Face"></picture></a>
-<a href="https://pypi.org/project/turnloop/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-pypi-dark.svg"><img src="assets/button-pypi-light.svg" width="150" alt="turnloop on PyPI"></picture></a>
+<a href="https://pypi.org/user/praneshJS/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-pypi-dark.svg"><img src="assets/button-pypi-light.svg" width="150" alt="PyPI, all my packages"></picture></a>
 <a href="mailto:praneshmadhan646@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-email-dark.svg"><img src="assets/button-email-light.svg" width="150" alt="Email"></picture></a>
 </p>
 
@@ -22,7 +22,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/numbers-phone-dark.svg">
   <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/numbers-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/numbers-dark.svg">
-  <img src="assets/numbers-light.svg" width="100%" alt="5 Python packages on PyPI, 3,600+ downloads, 320+ stars on github-readme-stats-fast">
+  <img src="assets/numbers-light.svg" width="100%" alt="9 Python packages on PyPI, 3,900+ downloads, 320+ stars on github-readme-stats-fast">
 </picture>
 </p>
 
@@ -49,7 +49,7 @@ Each tower in the city is one of these projects. The links go to my merged fixes
 <a href="https://github.com/Pranesh-2005/github-readme-stats-fast"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-stats-fast-dark.svg"><img src="assets/project-stats-fast-light.svg" width="390" alt="github-readme-stats-fast: GitHub stats cards and Action"></picture></a>
 </p>
 
-**Live demos:** [CloudLens](https://cloudlens-three.vercel.app), [stats cards](https://readme-stats-fast.vercel.app) · **PyPI:** [turnloop](https://pypi.org/project/turnloop/), [RagObserve](https://pypi.org/project/ragobserve/), [guardix](https://pypi.org/project/guardix/) ([prompt-injection guard](https://huggingface.co/PraneshJs/PromptGuard))
+**Live demos:** [CloudLens](https://cloudlens-three.vercel.app), [stats cards](https://readme-stats-fast.vercel.app) · **[PyPI](https://pypi.org/user/praneshJS/):** [turnloop](https://pypi.org/project/turnloop/), [RagObserve](https://pypi.org/project/ragobserve/), [guardix](https://pypi.org/project/guardix/) ([prompt-injection guard](https://huggingface.co/PraneshJs/PromptGuard))
 
 ## Experience
 
