@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">PRANESH S' GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 628, Total Commits in 2026 : 1022, Total PRs: 171, Total Issues: 32, Contributed to (last year): 35</desc>
+        <desc id="descId">Total Stars Earned: 628, Total Commits in 2026 : 1027, Total PRs: 171, Total Issues: 32, Contributed to (last year): 35</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 27.929351101785993;
+        stroke-dashoffset: 27.89544119301286;
       }
     }
   
