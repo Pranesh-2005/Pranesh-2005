@@ -25,15 +25,17 @@ YAW, SWAY, PERIOD, STEPS = 25, 12, 18, 36
 
 # repo, label, merged PRs, (x, y) on desktop, (x, y) on phone, footprint
 REPOS = [
-    ("Significant-Gravitas/AutoGPT", "AutoGPT", 1, (-345, -165), (-165, -230), 84),
-    ("huggingface/transformers", "Transformers", 1, (-165, -165), (0, -230), 84),
-    ("ggml-org/llama.cpp", "llama.cpp", 1, (15, -165), (165, -230), 84),
-    ("docling-project/docling", "Docling", 1, (195, -165), (-165, -95), 78),
-    ("google/adk-python", "Google ADK", 1, (365, -165), (0, -95), 72),
-    ("pipecat-ai/pipecat", "Pipecat", 2, (-255, 0), (165, -95), 72),
-    ("neuml/txtai", "txtai", 2, (-75, 0), (-165, 40), 72),
-    ("StarTrail-org/PixelRAG", "PixelRAG", 1, (105, 0), (0, 40), 72),
-    ("Arize-ai/openinference", "OpenInference", 2, (285, 0), (165, 40), 72),
+    ("home-assistant/core", "Home Assistant", 1, (-400, -165), (-85, -365), 84),
+    ("Significant-Gravitas/AutoGPT", "AutoGPT", 1, (-240, -165), (85, -365), 84),
+    ("huggingface/transformers", "Transformers", 1, (-80, -165), (-165, -230), 84),
+    ("ggml-org/llama.cpp", "llama.cpp", 1, (80, -165), (0, -230), 84),
+    ("docling-project/docling", "Docling", 1, (240, -165), (165, -230), 78),
+    ("assafelovic/gpt-researcher", "GPT Researcher", 1, (400, -165), (-165, -95), 76),
+    ("google/adk-python", "Google ADK", 1, (-320, 0), (0, -95), 72),
+    ("pipecat-ai/pipecat", "Pipecat", 2, (-160, 0), (165, -95), 72),
+    ("neuml/txtai", "txtai", 2, (0, 0), (-165, 40), 72),
+    ("StarTrail-org/PixelRAG", "PixelRAG", 1, (160, 0), (0, 40), 72),
+    ("Arize-ai/openinference", "OpenInference", 2, (320, 0), (165, 40), 72),
 ]
 
 THEMES = {
@@ -152,8 +154,8 @@ def font(name, file):
 
 def hero(theme, phone, count):
     t, rng = THEMES[theme], random.Random(7)
-    W, H, cx, cy = (640, 672, 318, 415) if phone else (1200, 750, 590, 428)
-    hx, y0, y1 = (245, -300, 225) if phone else (440, -235, 205)
+    W, H, cx, cy = (640, 748, 318, 491) if phone else (1200, 750, 590, 428)
+    hx, y0, y1 = (245, -435, 225) if phone else (440, -235, 205)
     name_y, size, name_w = (170, 71, 440) if phone else (145, 122, 780)
     fs = 19
     total = sum(r[2] for r in REPOS)
@@ -162,7 +164,7 @@ def hero(theme, phone, count):
     grid += "".join(f"M{-hx} {y}H{hx}" for y in range(y0 + 35, y1, 35))
     slab = box(0, (y0 + y1) / 2, 2 * hx, y1 - y0, -30, 30, t, rng, (t["edge_y"], t["edge_x"], t["top"]), 0)
     # nudge labels that would touch a neighbour at the end of the sway
-    lift = {"AutoGPT": 22, "Transformers": 11, "Google ADK": 11, "PixelRAG": 11} if phone else {"Transformers": 9}
+    lift = {"Home Assistant": 30, "AutoGPT": 22, "Transformers": 11, "Google ADK": 11, "PixelRAG": 11} if phone else {"Transformers": 9}
     roads, towers, labels = "", [], ""
     for i, (repo, label, prs, desk, mob, foot) in enumerate(REPOS):
         x, y = mob if phone else desk
@@ -207,7 +209,7 @@ def hero(theme, phone, count):
     if phone:
         copy = (f'<text x="28" y="50" font-size="31" fill="{t["ink"]}">AI engineer building LLM agents</text>'
                 f'<text x="28" y="84" font-size="22" fill="{t["sub"]}">{total} pull requests merged into {len(REPOS)} AI projects</text>'
-                f'<text x="28" y="650" font-size="21" fill="{t["sub"]}">Taller tower, more stars. One amber light per merged PR.</text>')
+                f'<text x="28" y="726" font-size="21" fill="{t["sub"]}">Taller tower, more stars. One amber light per merged PR.</text>')
     else:
         copy = (f'<text x="1170" y="58" text-anchor="end" font-size="34" fill="{t["ink"]}">AI engineer building LLM agents</text>'
                 f'<text x="1170" y="92" text-anchor="end" font-size="22" fill="{t["sub"]}">{total} pull requests merged into {len(REPOS)} AI projects</text>'
