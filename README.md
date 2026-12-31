@@ -34,7 +34,7 @@ Each tower in the city is one of these projects. The links go to my merged fixes
 - **AutoGPT** [#18465](https://github.com/Significant-Gravitas/AutoGPT/pull/18465): GitHub label blocks accept pull request links and special characters in labels
 - **Hugging Face Transformers** [#51761](https://github.com/huggingface/transformers/pull/51761): token healing no longer skips tail tokens that start with a space
 - **llama.cpp** [#33548](https://github.com/ggml-org/llama.cpp/pull/33548): <code>gguf-set-metadata</code> can set bool fields to false
-- **Docling** [#5832](https://github.com/docling-project/docling/pull/5832): the LaTeX parser keeps layout arguments out of document text
+- **Docling** [#5832](https://github.com/docling-project/docling/pull/5832), [#6123](https://github.com/docling-project/docling/pull/6123): the LaTeX parser keeps layout arguments out of document text and numbers lists correctly
 - **GPT Researcher** [#2475](https://github.com/assafelovic/gpt-researcher/pull/2475): one failed model call no longer aborts the whole multi-agent report
 - **Google ADK** [#8788](https://github.com/google/adk-python/pull/8788), [merged commit](https://github.com/google/adk-python/commit/3a4b783ab): agent tools receive real date and time values, not ISO strings
 - **Pipecat** [#7089](https://github.com/pipecat-ai/pipecat/pull/7089), [#7106](https://github.com/pipecat-ai/pipecat/pull/7106): text to speech reads "5,000" as "five thousand" and keeps clock times whole

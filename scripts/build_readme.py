@@ -29,7 +29,7 @@ REPOS = [
     ("Significant-Gravitas/AutoGPT", "AutoGPT", 1, (-240, -165), (85, -365), 84),
     ("huggingface/transformers", "Transformers", 1, (-80, -165), (-165, -230), 84),
     ("ggml-org/llama.cpp", "llama.cpp", 1, (80, -165), (0, -230), 84),
-    ("docling-project/docling", "Docling", 1, (240, -165), (165, -230), 78),
+    ("docling-project/docling", "Docling", 2, (240, -165), (165, -230), 78),
     ("assafelovic/gpt-researcher", "GPT Researcher", 1, (400, -165), (-165, -95), 76),
     ("google/adk-python", "Google ADK", 1, (-320, 0), (0, -95), 72),
     ("pipecat-ai/pipecat", "Pipecat", 2, (-160, 0), (165, -95), 72),
