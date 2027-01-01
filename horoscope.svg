@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="280" viewBox="0 0 620 280" role="img" aria-label="Pranesh-2005: The Early Bird. A green build is near. Do not celebrate early.">
+<style>text{font-family:Consolas,Menlo,monospace;font-size:13px;fill:#f5e9c9;text-anchor:middle}.left{text-anchor:start}.dim{font-size:9px;fill:#9a93b8}.hot{fill:#ffb347;font-size:17px;font-weight:bold}.big{font-size:24px;font-weight:bold;fill:#ffb347}path,rect.chart{fill:none;stroke:#c9a227;stroke-width:1.5}</style>
+<rect width="620" height="280" rx="14" fill="#17132b"/>
+<rect class="chart" x="20" y="20" width="240" height="240"/>
+<path d="M20 20l240 240M260 20l-240 240M140 20l120 120l-120 120l-120 -120Z"/>
+<text x="140" y="80">1</text><text x="140" y="91" class="dim">0h</text><text x="80" y="41.599999999999994">2</text><text x="80" y="52.599999999999994" class="dim">2h</text><text x="41.599999999999994" y="80">0</text><text x="41.599999999999994" y="91" class="dim">4h</text><text x="80" y="140">0</text><text x="80" y="151" class="dim">6h</text><text x="41.599999999999994" y="200" class="hot">44</text><text x="41.599999999999994" y="211" class="dim">8h</text><text x="80" y="238.4">2</text><text x="80" y="249.4" class="dim">10h</text><text x="140" y="200">8</text><text x="140" y="211" class="dim">12h</text><text x="200" y="238.4">1</text><text x="200" y="249.4" class="dim">14h</text><text x="238.4" y="200">4</text><text x="238.4" y="211" class="dim">16h</text><text x="200" y="140">16</text><text x="200" y="151" class="dim">18h</text><text x="238.4" y="80">14</text><text x="238.4" y="91" class="dim">20h</text><text x="200" y="41.599999999999994">8</text><text x="200" y="52.599999999999994" class="dim">22h</text>
+<text x="290" y="45" class="left dim">@Pranesh-2005 - 2027-01-01</text>
+<text x="290" y="80" class="left big">The Early Bird</text>
+<text x="290" y="120" class="left ">A green build is near. Do not</text>
+<text x="290" y="140" class="left ">celebrate early.</text>
+<text x="290" y="190" class="left ">Lucky command: git blame</text>
+<text x="290" y="212" class="left ">Lucky number: 65</text>
+<text x="290" y="255" class="left dim">Chart: last 100 public commits by hour</text>
+</svg>
