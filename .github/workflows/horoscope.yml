@@ -1,0 +1,18 @@
+name: horoscope
+
+on:
+  schedule:
+    - cron: "30 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  card:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: Pranesh-2005/commit-horoscope@v1
+        with:
+          utc_offset: "+05:30"
