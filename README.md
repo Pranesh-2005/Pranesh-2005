@@ -101,6 +101,10 @@ Each tower in the city is one of these projects. The links go to my merged fixes
 </picture>
 </p>
 
+<p align="center">
+<a href="https://github.com/Pranesh-2005/commit-horoscope"><img src="horoscope.svg" width="620" alt="Commit horoscope: today's coding sign and a chart of commit hours"></a>
+</p>
+
 **Certifications:** Anthropic, Introduction to Model Context Protocol and MCP Advanced Topics. Microsoft, Azure AI Fundamentals (AI-901). freeCodeCamp, Machine Learning with Python.
 
 <p align="center">
